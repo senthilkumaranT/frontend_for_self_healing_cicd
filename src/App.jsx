@@ -35,15 +35,6 @@ const COOKIES_MENU = [
     color: 'bg-yellow-950/20 border-yellow-800/30'
   },
   { 
-    id: 'double_fudge', 
-    name: 'Salted Double Fudge', 
-    description: 'Decadent Dutch cocoa dough packed with milk chocolate chunks and soft fudge ribbons.', 
-    price: 4.00, 
-    rating: '4.9', 
-    category: 'Decadent',
-    color: 'bg-orange-950/20 border-orange-850/30'
-  },
-  { 
     id: 'pistachio', 
     name: 'Matcha Pistachio Crunch', 
     description: 'Ceremonial grade Uji matcha cookie studded with roasted Sicilian pistachios.', 
